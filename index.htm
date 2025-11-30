@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSAQ - Clothing Brand</title>
+  <style>
+    /* Basic styling */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background-color: #222;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffb400;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1520975918318-3a4e6b7d42b3?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: white;
+      height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-shadow: 2px 2px 6px #000;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin: 10px 0 20px;
+    }
+
+    .hero button {
+      background-color: #ffb400;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #ff8c00;
+    }
+
+    /* Product Section */
+    .products {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 250px;
+      transition: 0.3s;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+    }
+
+    .product p {
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MUSAQ</h1>
+    <p>Luxury & Comfort in Every Stitch</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to MUSAQ</h1>
+    <p>Stylish clothes for everyone!</p>
+    <button>Shop Now</button>
+  </section>
+
+  <section class="products">
+    <h2>Our Latest Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="
+        <h3>Elegant Dress</h3>https://images.unsplash.com/photo-1554568218-0f1715e72254?auto=format&fit=crop&w=400&q=80" alt="Dress">
+        <p>$49.99</p>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80" alt="Men Shirt">
+        <h3>Men’s Casual Shirt</h3>
+        <p>$39.99</p>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1520975698519-59cdeaba85f0?auto=format&fit=crop&w=400&q=80" alt="Jacket">
+        <h3>Winter Jacket</h3>
+        <p>$69.99</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MUSAQ. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
